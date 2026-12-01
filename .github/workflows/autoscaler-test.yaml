@@ -1,0 +1,17 @@
+
+name: Autoscaler Queue Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  queue-test:
+    runs-on: self-hosted
+
+    steps:
+      - name: Simulate a long-running job
+        run: |
+          echo "Autoscaler test started"
+          echo "Runner: $RUNNER_NAME"
+          sleep 120
+          echo "Autoscaler test completed"
